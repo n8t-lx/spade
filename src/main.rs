@@ -12,6 +12,8 @@ fn main() {
     .output()
     .ok();
 
+        // thanks random reddit and stack overflow posts for the cd 
+        // and starship help :3
         
         if let Some(output) = starship_output {
     let raw_prompt = String::from_utf8_lossy(&output.stdout);
