@@ -1,0 +1,2 @@
+# spade
+rusty shell
